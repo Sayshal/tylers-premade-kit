@@ -266,7 +266,7 @@ async function extractPacks(packName, entryName) {
 function slugify(name) {
   return name
     .toLowerCase()
-    .replace("'", '')
+    .replaceAll("'", '')
     .replace(/[^\da-z]+/gi, ' ')
     .trim()
     .replace(/\s+|-{2,}/g, '-');
